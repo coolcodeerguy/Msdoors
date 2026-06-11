@@ -1,0 +1,2 @@
+_G.wl_key = "open n door"
+loadstring(game:HttpGet(("https://raw.githubusercontent.com/mstudio45/MSDOORS/main/MSHUB_Loader.lua"),true))()
